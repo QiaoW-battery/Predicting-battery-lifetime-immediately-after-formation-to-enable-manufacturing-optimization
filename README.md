@@ -6,20 +6,20 @@ The custom code enables prediction of battery capacity and ageing modes immediat
 
 ## Environment
 The codebase has been tested with the following setup:
-- MATLAB: R2021b or newer
+- MATLAB: R2025a or newer
 - Toolbox: Statistics and Machine Learning Toolbox
 
 ## Quick start
 matlab
-% 1. Add path for function files
+1. Add path for function files
 addpath('./func')
 
-% 2. Load dataset
-% X: m × n double matrix, m = number of batteries, n = number of features
-% y: m × 1 double vector, prediction target
+2. Load dataset
+X: m × n double matrix, m = number of batteries, n = number of features
+y: m × 1 double vector, prediction target
 load('batch/feature_and_target.mat')
 
-% 3. Run the main script
+3. Run the main script
 Main
 
 ## File description
